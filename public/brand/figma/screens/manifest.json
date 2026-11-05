@@ -1,0 +1,45 @@
+{
+  "fileKey": "AaTcQv1cJxejKOGVAzpkx7",
+  "sectionNode": "5495:144450",
+  "retrieved": "2026-11-05",
+  "fit": "Centered, aspect ratio preserved on white 1920 \u00d7 1080 canvas",
+  "variants": [
+    "A",
+    "B"
+  ],
+  "assets": [
+    {
+      "screen": "TV1",
+      "file": "apex-swe-benchmark.png",
+      "nodeId": "5495:144448",
+      "source": "https://www.figma.com/design/AaTcQv1cJxejKOGVAzpkx7?node-id=5495-144448",
+      "kind": "Original image fill",
+      "width": 1645,
+      "height": 1099,
+      "bytes": 325634,
+      "sha256": "92ce72b8fe707b58246da614f8217391c7c1a98031e4e13e8322d83feee8a04a"
+    },
+    {
+      "screen": "TV2",
+      "file": "text-image-degradation.png",
+      "nodeId": "5495:144222",
+      "source": "https://www.figma.com/design/AaTcQv1cJxejKOGVAzpkx7?node-id=5495-144222",
+      "kind": "Native Figma frame export",
+      "width": 800,
+      "height": 431,
+      "bytes": 39210,
+      "sha256": "9f480c3745dc1456a3771b1e36124c61937dcf4e0c35899617f6c64341db47a7"
+    },
+    {
+      "screen": "TV3",
+      "file": "model-accuracy-summary.png",
+      "nodeId": "5495:144352",
+      "source": "https://www.figma.com/design/AaTcQv1cJxejKOGVAzpkx7?node-id=5495-144352",
+      "kind": "Native Figma frame export",
+      "width": 800,
+      "height": 362,
+      "bytes": 35164,
+      "sha256": "e2a4e897495acd89e0ddbd61256e19fa54df402a221101487892b310c2a0d5c4"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Retrieved 2026-11-04 for the local Mercor NeurIPS booth concept.
+mercor-mark.svg: https://www.mercor.com/images/m_logo.svg
+sails.webp: https://www.mercor.com/images/neurips/sails.webp
+inter.woff2: https://www.mercor.com/_next/static/media/e4af272ccee01ff0-s.p.woff2
+Research context: https://www.mercor.com/neurips/
+qr-research.svg encodes https://www.mercor.com/apex/
+qr-careers.svg encodes https://www.mercor.com/neurips/#roles
+
+Official brand assets retrieved 2026-11-04 from https://www.mercor.com/brand/
+mercor-ribbon-primary.svg: https://cdn.sanity.io/files/h6s14f4z/production/5c8138f794a14a410f724f21f69f106ea3d45bdb.svg
+mercor-ribbon-white.svg: https://cdn.sanity.io/files/h6s14f4z/production/4ed4fe31199c87fb43454728f18dd380e6c2d1a5.svg
+mercor-logotype-black.svg (official secondary colored lockup): https://cdn.sanity.io/files/h6s14f4z/production/ab756d101624f2b4cfe4fa4c2b087600fa193da3.svg
+mercor-logotype-white.svg (official secondary white lockup): https://cdn.sanity.io/files/h6s14f4z/production/0ade2d4773524d31436c667d1ac205e2b6f5f48d.svg
+mercor-lockup-color.svg and mercor-lockup-white.svg: transparent cropped derivatives made by scripts/prepare-logos.mjs. Original paths, gradients, clip paths and opacity retained.
+The earlier mercor-mark.svg is retained as a source reference; the scene now uses the complete official lockups instead of its flattened silhouette.

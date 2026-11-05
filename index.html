@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-lighting="day">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#f3f4f5"/><title>Mercor — Stand 59</title></head>
+<body>
+<main id="viewport" role="img" aria-label="Interactive Mercor booth. Drag to orbit, scroll to zoom, and right-drag to pan."></main>
+<div class="variant-control">
+  <select id="variant-select" class="viewer-control" aria-label="Artwork variant" disabled>
+    <option value="A">Variant A</option>
+    <option value="B">Variant B</option>
+  </select>
+  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+</div>
+<span id="variant-status" class="sr-only" role="status"></span>
+<button id="lighting-toggle" class="viewer-control" type="button" aria-label="Switch to night lighting" title="Switch to night lighting" aria-pressed="false" disabled>
+  <svg class="lighting-icon lighting-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.6 13.2A8.7 8.7 0 0 1 10.8 3.4 8.7 8.7 0 1 0 20.6 13.2Z"/></svg>
+  <svg class="lighting-icon lighting-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+</button>
+<div id="loading" aria-hidden="true"></div>
+<div id="scene-error" role="alert" hidden></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>

@@ -1,0 +1,218 @@
+{
+  "source": "Figma MCP asset exports",
+  "fileKey": "AaTcQv1cJxejKOGVAzpkx7",
+  "sectionNodeId": "5495:8981",
+  "downloadedDate": "2026-11-05",
+  "assets": [
+    {
+      "file": "a1-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/ab08cc0d-cd59-4b1c-98e8-f419680294e8/96636.svg",
+      "sourcePanelId": "A1",
+      "sourceNodeId": "5495:8982",
+      "sha256": "29931d88152ac9237a247771ff9bb535e4cd61606d6947603b15cc703044bd8e",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      }
+    },
+    {
+      "file": "a1-stacked-logo.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/ab08cc0d-cd59-4b1c-98e8-f419680294e8/6b7ab.svg",
+      "sourcePanelId": "A1",
+      "sourceNodeId": "5495:8982",
+      "sha256": "736716677c85cdd567139e94ae96977ca65dc7f84d6f81ade983159e1abc2046",
+      "rootDimensions": {
+        "width": "259.506",
+        "height": "236.222",
+        "viewBox": "0 0 259.506 236.222"
+      }
+    },
+    {
+      "file": "a4-stacked-logo.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/1f48e54a-4f68-47dc-916c-b42820a2d134/6b7ab.svg",
+      "sourcePanelId": "A4",
+      "sourceNodeId": "5495:9189",
+      "sha256": "a410d990c341a2dbbec2b1122b093b602f6d3933283b3f46c97f371fce355938",
+      "rootDimensions": {
+        "width": "259.506",
+        "height": "236.222",
+        "viewBox": "0 0 259.506 236.222"
+      }
+    },
+    {
+      "file": "a4-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/1f48e54a-4f68-47dc-916c-b42820a2d134/96636.svg",
+      "sourcePanelId": "A4",
+      "sourceNodeId": "5495:9189",
+      "sha256": "29931d88152ac9237a247771ff9bb535e4cd61606d6947603b15cc703044bd8e",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      }
+    },
+    {
+      "file": "b1-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/956a3757-aecd-44f0-a450-3dbcadbc5602/24ad0.svg",
+      "sourcePanelId": "B1",
+      "sourceNodeId": "5495:8995",
+      "sha256": "9606c35736301a51427ae7d5910d0f11c8eb7268eef5bcc95b4c8aa7d3269124",
+      "rootDimensions": {
+        "width": "581",
+        "height": "581",
+        "viewBox": "0 0 581 581"
+      }
+    },
+    {
+      "file": "b1-ribbon.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/956a3757-aecd-44f0-a450-3dbcadbc5602/9341e.svg",
+      "sourcePanelId": "B1",
+      "sourceNodeId": "5495:8995",
+      "sha256": "97e84a8ee086a6a5d60073811001e9adde4951db55a19b47e847125353319812",
+      "rootDimensions": {
+        "width": "153",
+        "height": "133.875",
+        "viewBox": "0 0 153 133.875"
+      }
+    },
+    {
+      "file": "b2-ribbon.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/080bef5a-5b51-42bb-9276-e94ddad7cc30/9341e.svg",
+      "sourcePanelId": "B2",
+      "sourceNodeId": "5495:9051",
+      "sha256": "4e19b3b20134c9799ac760971bf5a54189c673b05036071a480a9a57b6936e51",
+      "rootDimensions": {
+        "width": "153",
+        "height": "133.875",
+        "viewBox": "0 0 153 133.875"
+      }
+    },
+    {
+      "file": "b2-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/080bef5a-5b51-42bb-9276-e94ddad7cc30/24ad0.svg",
+      "sourcePanelId": "B2",
+      "sourceNodeId": "5495:9051",
+      "sha256": "9606c35736301a51427ae7d5910d0f11c8eb7268eef5bcc95b4c8aa7d3269124",
+      "rootDimensions": {
+        "width": "581",
+        "height": "581",
+        "viewBox": "0 0 581 581"
+      }
+    },
+    {
+      "file": "c1-lockup.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/8e1c1c5c-145c-40c0-9a88-fce907f03861/20ef2.svg",
+      "sourcePanelId": "C1",
+      "sourceNodeId": "5495:9109",
+      "sha256": "1f6b7b5bac92dcb5ea1f44cf93d5a4c7099b7cbab367b2e4cda4f054855ff7ed",
+      "rootDimensions": {
+        "width": "601.494",
+        "height": "107.636",
+        "viewBox": "0 0 601.494 107.636"
+      }
+    },
+    {
+      "file": "c2-lockup.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/bf587f2f-1fee-4e32-9781-8bd9a9021e47/12b71.svg",
+      "sourcePanelId": "C2",
+      "sourceNodeId": "5495:9169",
+      "sha256": "1f6b7b5bac92dcb5ea1f44cf93d5a4c7099b7cbab367b2e4cda4f054855ff7ed",
+      "rootDimensions": {
+        "width": "601.494",
+        "height": "107.636",
+        "viewBox": "0 0 601.494 107.636"
+      }
+    },
+    {
+      "file": "g-lockup-1.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/2d7460cd-d3fc-444b-8a64-0b0a9f27700e/5c73d.svg",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:9137",
+      "sha256": "1bfd64b66faae3dccc8f633621d582c5da715198832f4f794e937fb27056f754",
+      "rootDimensions": {
+        "width": "1276.15",
+        "height": "228.364",
+        "viewBox": "0 0 1276.15 228.364"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "g-lockup-2.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/2d7460cd-d3fc-444b-8a64-0b0a9f27700e/04138.svg",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:9137",
+      "sha256": "5c50f7e51715663096890e3e3cc5a4e2f57c8897e3c11a2d2c5ba291661f434f",
+      "rootDimensions": {
+        "width": "1276.15",
+        "height": "228.364",
+        "viewBox": "0 0 1276.15 228.364"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "g-edge-fade.png",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/2d7460cd-d3fc-444b-8a64-0b0a9f27700e/09cc5.png",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:144451",
+      "sourceNodeIds": [
+        "5495:144451",
+        "5495:144452"
+      ],
+      "sha256": "fb5d20a568b5acac8cabade8a84387c2e9e1ef2e12ed3212d4a6044184e93e66",
+      "dimensions": {
+        "width": 1024,
+        "height": 22,
+        "hasAlpha": true
+      },
+      "refreshedDate": "2026-11-05",
+      "usage": "Original Figma overlay asset, centered cover in 15700 × 326 mm slots at y=0 and y=674; bottom slot mirrored vertically."
+    }
+  ],
+  "ringLayout": {
+    "sourceNodeId": "5495:9137",
+    "refreshedDate": "2026-11-05",
+    "gradientDirection": "Nearly horizontal navy-to-purple bands with bright-purple peaks at 24.929% and 75.776%",
+    "layout": "Unchanged three lockups and three messages; 15700 x 1000 mm layout fitted to the existing ring circumference.",
+    "gradientAngleDegrees": 89.60505023945544,
+    "gradientStopsAlongLine": [
+      {
+        "offset": 0,
+        "color": "#090038"
+      },
+      {
+        "offset": 0.24929,
+        "color": "#565af6"
+      },
+      {
+        "offset": 0.50587,
+        "color": "#090038"
+      },
+      {
+        "offset": 0.75776,
+        "color": "#565af6"
+      },
+      {
+        "offset": 1.0116,
+        "color": "#090038"
+      }
+    ],
+    "interiorAndRims": "Same unlettered gradient with the original top/bottom fade overlays and angular alignment as the exterior; rims sample matching rows and inward-facing opaque geometry is retained.",
+    "edgeFades": {
+      "asset": "g-edge-fade.png",
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 15700,
+        "height": 326
+      },
+      "bottom": {
+        "x": 0,
+        "y": 674,
+        "width": 15700,
+        "height": 326,
+        "scaleY": -1
+      }
+    }
+  }
+}

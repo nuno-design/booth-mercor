@@ -1,0 +1,230 @@
+{
+  "source": "Figma MCP asset exports",
+  "fileKey": "AaTcQv1cJxejKOGVAzpkx7",
+  "sectionNodeId": "5495:5194",
+  "downloadedDate": "2026-11-05",
+  "assets": [
+    {
+      "file": "a1-stacked-logo.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/8c17be87-77d2-498f-955e-f88c473e4653/6b7ab.svg",
+      "sourcePanelId": "A1",
+      "sourceNodeId": "5495:2121",
+      "sha256": "a410d990c341a2dbbec2b1122b093b602f6d3933283b3f46c97f371fce355938",
+      "rootDimensions": {
+        "width": "259.506",
+        "height": "236.222",
+        "viewBox": "0 0 259.506 236.222"
+      }
+    },
+    {
+      "file": "a1-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/8c17be87-77d2-498f-955e-f88c473e4653/8a297.svg",
+      "sourcePanelId": "A1",
+      "sourceNodeId": "5495:2121",
+      "sha256": "b0e863e43c184f68061889b0d911aaaa3769e3a3a6671c7cb347189b0b9635fa",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      }
+    },
+    {
+      "file": "a4-stacked-logo.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/e81efa83-c89a-4503-99d3-941df92055cc/6b7ab.svg",
+      "sourcePanelId": "A4",
+      "sourceNodeId": "5495:2124",
+      "sha256": "a410d990c341a2dbbec2b1122b093b602f6d3933283b3f46c97f371fce355938",
+      "rootDimensions": {
+        "width": "259.506",
+        "height": "236.222",
+        "viewBox": "0 0 259.506 236.222"
+      }
+    },
+    {
+      "file": "a4-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/e81efa83-c89a-4503-99d3-941df92055cc/8a297.svg",
+      "sourcePanelId": "A4",
+      "sourceNodeId": "5495:2124",
+      "sha256": "b0e863e43c184f68061889b0d911aaaa3769e3a3a6671c7cb347189b0b9635fa",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      }
+    },
+    {
+      "file": "b1-ribbon.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/e82fe159-3cef-420f-afd8-90e219d5b9f1/8645a.svg",
+      "sourcePanelId": "B1",
+      "sourceNodeId": "5495:2127",
+      "sha256": "d6b964b1e85310355ffd226d5294cce1eb91a181fe567c786f3cc1d181d9b5c5",
+      "rootDimensions": {
+        "width": "153",
+        "height": "132.358",
+        "viewBox": "0 0 153 132.358"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "b1-wordmark.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/e82fe159-3cef-420f-afd8-90e219d5b9f1/e2eb1.svg",
+      "sourcePanelId": "B1",
+      "sourceNodeId": "5495:2127",
+      "sha256": "11fb0bed07c1ccb494f79623b3c2417ef6342a2e91bf0b99d688a6461db36397",
+      "rootDimensions": {
+        "width": "414.578",
+        "height": "66.0542",
+        "viewBox": "0 0 414.578 66.0542"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "b1-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/e82fe159-3cef-420f-afd8-90e219d5b9f1/750f2.svg",
+      "sourcePanelId": "B1",
+      "sourceNodeId": "5495:2127",
+      "sha256": "1677a24aeee659592bc6c29e90c522ef11f620fa648c27e8886da1c5873a2a76",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "b2-ribbon.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/3c3d48a1-5846-48d2-93ec-6d2b74c7aa4c/8645a.svg",
+      "sourcePanelId": "B2",
+      "sourceNodeId": "5495:2128",
+      "sha256": "d6b964b1e85310355ffd226d5294cce1eb91a181fe567c786f3cc1d181d9b5c5",
+      "rootDimensions": {
+        "width": "153",
+        "height": "132.358",
+        "viewBox": "0 0 153 132.358"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "b2-wordmark.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/3c3d48a1-5846-48d2-93ec-6d2b74c7aa4c/e2eb1.svg",
+      "sourcePanelId": "B2",
+      "sourceNodeId": "5495:2128",
+      "sha256": "11fb0bed07c1ccb494f79623b3c2417ef6342a2e91bf0b99d688a6461db36397",
+      "rootDimensions": {
+        "width": "414.578",
+        "height": "66.0542",
+        "viewBox": "0 0 414.578 66.0542"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "b2-qr.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/3c3d48a1-5846-48d2-93ec-6d2b74c7aa4c/750f2.svg",
+      "sourcePanelId": "B2",
+      "sourceNodeId": "5495:2128",
+      "sha256": "1677a24aeee659592bc6c29e90c522ef11f620fa648c27e8886da1c5873a2a76",
+      "rootDimensions": {
+        "width": "368.117",
+        "height": "368.117",
+        "viewBox": "0 0 368.117 368.117"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "g-lockup-1.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/6bf0e236-608a-4a91-b453-2d41cb61d5d7/5c73d.svg",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:2139",
+      "sha256": "04b6d07040370acd106e1a612d778d351b5f5c40f154cbdf37321cf865edad82",
+      "rootDimensions": {
+        "width": "1276.15",
+        "height": "228.364",
+        "viewBox": "0 0 1276.15 228.364"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "g-lockup-2.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/6bf0e236-608a-4a91-b453-2d41cb61d5d7/04138.svg",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:2139",
+      "sha256": "5c50f7e51715663096890e3e3cc5a4e2f57c8897e3c11a2d2c5ba291661f434f",
+      "rootDimensions": {
+        "width": "1276.15",
+        "height": "228.364",
+        "viewBox": "0 0 1276.15 228.364"
+      },
+      "refreshedDate": "2026-11-05"
+    },
+    {
+      "file": "c1-lockup.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/51ed0561-fe0a-48c4-90cd-6ee73c6b2163/20ef2.svg",
+      "sourcePanelId": "C1",
+      "sourceNodeId": "5495:2129",
+      "sha256": "1f6b7b5bac92dcb5ea1f44cf93d5a4c7099b7cbab367b2e4cda4f054855ff7ed",
+      "rootDimensions": {
+        "width": "601.494",
+        "height": "107.636",
+        "viewBox": "0 0 601.494 107.636"
+      }
+    },
+    {
+      "file": "c2-lockup.svg",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/6852ab2f-b4a1-40ea-8c82-026a332812af/12b71.svg",
+      "sourcePanelId": "C2",
+      "sourceNodeId": "5495:2130",
+      "sha256": "1f6b7b5bac92dcb5ea1f44cf93d5a4c7099b7cbab367b2e4cda4f054855ff7ed",
+      "rootDimensions": {
+        "width": "601.494",
+        "height": "107.636",
+        "viewBox": "0 0 601.494 107.636"
+      }
+    },
+    {
+      "file": "g-background.png",
+      "sourceUrl": "https://www.figma.com/api/mcp/asset/6bf0e236-608a-4a91-b453-2d41cb61d5d7/f4a33.png",
+      "sourcePanelId": "G",
+      "sourceNodeId": "5495:2139",
+      "sha256": "6596276b1b82cedc19d4a258261377125067048c79a647a1eba29463272cc703",
+      "dimensions": {
+        "width": 1024,
+        "height": 66
+      },
+      "refreshedDate": "2026-11-05",
+      "usage": "Original background image supplied by get_design_context, centered with object-cover in the 15700 × 1000 frame; not a screenshot of the complete artwork."
+    }
+  ],
+  "layoutAdaptations": {
+    "bodyCopy": "Obvious B1/B2 grammatical errors corrected by default with user approval; original wording remains available through cleanCopy=false.",
+    "outwardWingQr": "drawFigmaWing supports qrLift in millimetres; default 0 preserves Figma positions. Scene integration uses a 170 mm lift for the QR and URL together to clear the 1.188 m planter canopy, retaining the original logo position.",
+    "bannerWidth": "Figma frame is 15700 mm wide; scene integration scales this layout to the actual pi × 5000 mm ring circumference."
+  },
+  "ringLayout": {
+    "sourceNodeId": "5495:2139",
+    "refreshedDate": "2026-11-05",
+    "background": "g-background.png, purple/lavender bands around the circumference",
+    "layout": "Original three SVG logo slots and three text messages are unchanged.",
+    "frame": {
+      "width": 15700,
+      "height": 1000
+    },
+    "integration": "Fitted to the physical circumference; the plain background continues on the inner face and matching top/bottom rim UVs."
+  },
+  "wallLayout": {
+    "sourceNodeIds": {
+      "B1": "5495:2127",
+      "B2": "5495:2128"
+    },
+    "refreshedDate": "2026-11-05",
+    "bodyTypography": {
+      "font": "Inter",
+      "weight": 400,
+      "size": 90,
+      "lineHeight": 120,
+      "left": 220,
+      "top": 1068.24,
+      "width": 2040
+    },
+    "layout": "White backgrounds, 232 mm two-line headings, original logo and QR positions, and corrected copy match the latest Figma frames."
+  }
+}
